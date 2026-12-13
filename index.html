@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+    background: #1f1f1f;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Поля ввода */
+#email,
+#password {
+    width: 350px;
+    height: 60px;
+    padding: 0 16px;
+    background: transparent;
+    border: 1px solid #8ab4f8;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.2s;
+}
+
+/* Placeholder */
+#email::placeholder,
+#password::placeholder {
+    color: #bdbdbd;
+}
+
+/* При нажатии на поле */
+#email:focus,
+#password:focus {
+    border: 2px solid #a8c7fa;
+    box-shadow: 0 0 0 1px rgba(138, 180, 248, 0.15);
+}
+
+/* Кнопка Login */
+#login {
+    background: #a8c7fa;
+    color: #202124;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Наведение */
+#login:hover {
+    background: #c2d7ff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* Нажатие */
+#login:active {
+    transform: scale(0.96);
+}
+</style>
+<body>
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <button id="login" onclick="a()">Login</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
